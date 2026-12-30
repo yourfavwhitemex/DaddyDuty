@@ -2,6 +2,8 @@
 
 12 kids. 6 moms. Zero sleep.
 
+**Play it:** https://daddyduty.victorianuestra.com
+
 ![Alvin Banks runs from his 12 kids and six shouting moms](assets/share.jpg)
 
 A 16-bit pixel art comedy life sim. Alvin Banks has 12 days until Christmas, one calendar and a lot of explaining to do. Drive the city, show up on time, remember the presents, and stay awake.
@@ -16,7 +18,7 @@ It is plain HTML, CSS and JavaScript with no build step. Serve the folder with a
 
     python3 -m http.server
 
-Then open http://localhost:8000. GitHub Pages can serve it straight from the main branch.
+Then open http://localhost:8000. GitHub Pages serves it straight from the main branch, at the address in `CNAME`.
 
 ## Credits
 
