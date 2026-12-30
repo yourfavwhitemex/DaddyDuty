@@ -1,0 +1,18 @@
+DADDY DUTY: The Alvin Banks Experience. A MexGaming game.
+Cast, landmark buildings and icons: Daddy Duty Coastal City Pack. The open city is rebuilt from that pack's map: its roads, river, coast, downtown and homes, at walking scale.
+Homes, towers, trees and street props: original 3D models rendered to pixel sprites, using a crease-and-highlight finish learned from dotta-experiments (github.com/aimrdy/dotta-experiments), MIT.
+Furniture, cars, holiday props, emotes, jingles: Kenney (kenney.nl), CC0, rendered to pixel sprites.
+Fireworks, POW, hearts and bursts: pixelfx (github.com/patch-gg/pixelfx), MIT, (c) Patch. Parts adapt Sprite Fusion VFX, (c) 2026 Hugo Duprez, MIT.
+Diamond wipe: idea from Universal Transition Shader (github.com/cashew-olddew), MIT.
+Lighting: technique inspired by LutLight2D (github.com/NullTale).
+Fonts: Jersey 10, Jersey 15, Silkscreen, SIL Open Font License.
+Music and most sounds: original, synthesised in the browser. "Deck the Halls" is traditional.
+
+Fight Sleep: announcer from Kenney Voiceover Pack: Fighter and punches from Kenney Impact Sounds (CC0, kenney.nl). Alvin, Sleep and the moms' yell sprites supplied by the game's owner. Fight music is an arrangement of Brahms' Lullaby (1868, public domain).
+
+City scenery is cut, tiled and repainted from the owner's Daddy Duty Coastal City Pack; ground textures are quilted from its city painting. Furniture is Kenney kits (CC0) re-inked to match. Townspeople, building staff, photographers, dogs and vehicles: the owner's Street Cast, Expanded World Cast and City Cast Redesign packs. Interface frames and icons are original pixel art.
+
+Logo: supplied by the game's owner in layers and animated in the browser. Alvin's resting, sitting, tired, dad, drama and carrying poses: the owner's Alvin animation pack.
+Walk cycles for the townspeople, photographers, dogs and Alvin: the owner's Walk Cycle pack.
+Sound effects: 8-bit menu, coin and win sounds from the HAP 8-Bit SFX pack (licensed for use in games). Doors, footsteps, impacts, coins and interface sounds: Kenney (kenney.nl), CC0.
+Kid walks, action poses, reacting crowd and mini-game props: the owner's Arcade Expansion art.

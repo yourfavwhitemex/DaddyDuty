@@ -1,0 +1,21 @@
+// ---------- what it is all for: will her door open on Christmas morning? One number built from the five meters
+const DOOR=65,wants=m=>{const q=S.moms[m];return q.r*.3+q.t*.25+q.q*.2+q.s*.1+(100-q.f)*.15},opens=m=>S.doors?S.doors.includes(m):wants(m)>=DOOR,doorsN=()=>MOMS.filter(opens).length,giftsN=()=>KIDS.filter(k=>S.kids[k].g==='right').length;
+const goalLine=()=>`Christmas doors open: ${doorsN()} of 6. Right gifts: ${giftsN()} of 12.`;
+// the meter holding her back the most, and what moves it
+const HELP={r:'Catch up, bring her a gift or take her to dinner.',t:'Be where you said you would be, on time. Honest answers help.',q:'Catch up, or hang out with her kids.',s:'Send support from your phone.',f:'Apologize, then show up for something.'};
+const holdback=m=>{const q=S.moms[m],L=[['r',(100-q.r)*.3],['t',(100-q.t)*.2],['q',(100-q.q)*.2],['s',(100-q.s)*.1],['f',q.f*.17]];return L.sort((a,b)=>b[1]-a[1])[0][0]};
+// higher fame, better pay: an average week pays a bit under full rate, a famous one a bit over
+const pay=n=>Math.round(n*(.45+S.fame*.0065)*bend('pay')/50)*50;
+// the more famous he is, the less each extra headline adds
+const fameUp=n=>{if(n>0)n=Math.round(n*bend('fup'));const g=n>0&&S.fame>=70?Math.max(1,Math.round(n*.4)):n;S.fame=clamp(S.fame+g,0,100);return g};
+// free time: the one thing that would help most right now
+function idea(){const h=[...MOMS].sort((a,b)=>S.moms[b].f-S.moms[a].f)[0],low=[...MOMS].sort((a,b)=>wants(a)-wants(b)),known=KIDS.filter(k=>S.kids[k].w&&S.kids[k].g!=='right'),cost=known.reduce((n,k)=>n+giftCost(KID[k].wish),0);
+ if(S.min>H(21,30))return['Alvin3','Bedtime','Sleep on the couch at Banks Studio','Studio'];
+ if(S.en<22)return['Alvin5','You are running on empty','Coffee or a nap at Banks Studio','Studio'];
+ if(S.moms[h].f>=74)return[h,`${h} is about to blow`,'Go apologize before 100 percent',h];
+ if(S.cash<1500&&(!was('re')||S.min>H(17)&&!was('om')))return was('re')?['Alvin2','Make some money','Open mic at The Punchline','Club']:['Alvin0','Make some money',`Shoot promos at the Studio, ${usd(pay(1500*bend('promo')))}`,'Studio'];
+ if((known.length>=5||S.day>=8&&known.length)&&S.cash>cost)return[known[0],`Buy ${known.length} gift${known.length>1?'s':''}`,'You know what they want. The Galleria',"Mall"];
+ for(const m of low){const k=MOM[m].kids.find(k=>!S.kids[k].w);if(k&&S.day<LAST){const at=whereIs(k);return[k,`Ask ${k} about Christmas`,at===m?`${MOM[m].home.replace(/\.$/,'')}. ${m}'s door: ${Math.round(wants(m))}%`:`At ${PL[at].n} today`,at]}}
+ const m=low[0];return wants(m)<DOOR?[m,`Win over ${m}`,`Her door is at ${Math.round(wants(m))}%. It opens at ${DOOR}%`,m]:[KIDS.filter(k=>S.kids[k].hang!==S.day).sort((a,b)=>S.kids[a].b-S.kids[b].b)[0]||'Alvin1','Hang out with a kid','Costs nothing. Helps everything.',whereIs(KIDS.filter(k=>S.kids[k].hang!==S.day).sort((a,b)=>S.kids[a].b-S.kids[b].b)[0]||'Jett')]}
+const NOPE={Melody:'Send the presents with a driver, Alvin. The children will wave from the balcony.',Brielle:'I looked for you in the binder. There is no tab for you this year.',Zara:'You can hear about our Christmas on the radio. Like everybody else.',London:'We did the matching pajamas. We did not order yours.',Alyssa:'I asked the ocean about you. It went out and did not come back.',Keisha:'You did not put in the reps. That is all I have to say.'};
+const PORCH={Melody:'You may leave them by the fountain. The kids can come out for five minutes.',Brielle:'The porch is fine. You have six minutes. I am being generous.',Zara:'Porch only. Otis can come say whale.',London:'Hi. So. The porch has nice light. Let us do the porch.',Alyssa:'The house is not open to you today. The steps are.',Keisha:'Outside. Hug your son. Then keep it moving.'},LETIN={Melody:'...You remembered what they wanted. Both of them. Come in. Wipe your feet.',Brielle:'Every one of them is right. I checked them against the list. ...There is coffee.',Zara:'You LISTENED? To all three? Get in here before I change my mind.',London:'Okay, that is the exact right thing. I am not crying. Come in.',Alyssa:'You heard them. That is all I ever wanted. Come inside.',Keisha:'You paid attention. That counts as a rep. Come in, it is cold.'};
